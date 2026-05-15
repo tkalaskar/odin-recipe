@@ -3,53 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recipe</title>
+    <meta name="description" content="Hyderabadi-style chicken biryani with layered rice, marinated chicken, and dum cooking.">
+    <title>Chicken Biryani | Odin Kitchen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
 </head>
-<body>
-    <a href="../index.html">Homepage</a>
-    <h1>Chicken Biryani</h1>
-    <img src="chicken-biryani.jpg" width=180 alt="chicken-biryani">
+<body class="recipe-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="site-logo" href="../index.html">Odin <span>Kitchen</span></a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="../index.html#quick">Quick</a>
+                <a href="../index.html#comfort">Comfort</a>
+                <a href="../index.html#world">World</a>
+                <a href="../index.html#light">Lighter</a>
+                <a href="../index.html#sweet">Sweet</a>
+            </nav>
+        </div>
+    </header>
 
-    <h3>Description</h3>
-    <p>This Chicken Biryani is a classic Hyderabadi-style recipe. 
-        Layered with tender marinated chicken, fragrant basmati rice, crispy onions, herbs and saffron milk. 
-        It's cooked low and slow using the traditional dum method to lock in all the flavour. 
-        A proper crowd-pleaser and perfect for a weekend cook-up.</p>
-    
-    <h3>Ingredients</h3>
-    <ul>
-        <li>3 large red onions, sliced thin</li>
-        <li>peanut oil for shallow frying</li>
-        <li>4 tbsp yoghurt</li>
-        <li>1 kg chicken thighs, bone in, skin off</li>
-        <li>1 tsp kashmiri chilli powder</li>
-        <li>1/2 tsp ground turmeric</li>
-        <li>1 tsp garam masala</li>
-        <li>3 tsp ginger paste</li>
-        <li>1 tsp garlic paste</li>
-        <li>juice of 1 lemon</li>
-        <li>2 green chillies</li>
-        <li>1 large pinch of saffron threads</li>
-        <li>2 cinnamon sticks</li>
-        <li>14 green cardamom pod</li>
-        <li>2 tsp cumin seeds</li>
-        <li>6 cloves</li>
-        <li>salt to taste</li>
-        <li>1 bunch mint</li>
-        <li>1 bunch coriander</li>
-        <li>500g aged basmati rice</li>
-        <li>¼ cup of milk, warmed</li>
-    </ul>
+    <main id="main" class="recipe-main">
+        <article class="recipe-article">
+            <header class="recipe-header">
+                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> · Comfort · Chicken biryani</nav>
+                <h1>Chicken biryani</h1>
+                <p class="recipe-meta">Serves 6–8 · About 2 hours including marinating</p>
+            </header>
 
-    <h3>Steps:</h3>
-    <ol>
-        <li>Fry the onions</li>
-        <li>Marinate chicken</li>
-        <li>Prepare the rice</li>
-        <li>Make Saffron Milk</li>
-        <li>Cook the rice</li>
-        <li>Cook chicken and layer the biryani</li>
-    </ol>
+            <figure class="recipe-hero">
+                <img src="https://images.unsplash.com/photo-1633945274405-6c1c00c8cc9f?w=1200&q=80" width="800" height="500" alt="Aromatic chicken biryani with rice and herbs">
+            </figure>
 
+            <div class="recipe-body">
+                <section>
+                    <h2>Description</h2>
+                    <p>This chicken biryani is a classic Hyderabadi-style recipe. It is layered with tender marinated chicken, fragrant basmati rice, crispy onions, herbs, and saffron milk. It is cooked low and slow using the traditional dum method to lock in the flavour — a proper crowd-pleaser for a weekend cook-up.</p>
+                </section>
+
+                <section class="panel">
+                    <h2>Ingredients</h2>
+                    <ul>
+                        <li>3 large red onions, sliced thin</li>
+                        <li>Peanut oil for shallow frying</li>
+                        <li>4 tbsp yoghurt</li>
+                        <li>1 kg chicken thighs, bone in, skin off</li>
+                        <li>1 tsp Kashmiri chilli powder</li>
+                        <li>½ tsp ground turmeric</li>
+                        <li>1 tsp garam masala</li>
+                        <li>3 tsp ginger paste</li>
+                        <li>1 tsp garlic paste</li>
+                        <li>Juice of 1 lemon</li>
+                        <li>2 green chillies</li>
+                        <li>1 large pinch saffron threads</li>
+                        <li>2 cinnamon sticks</li>
+                        <li>14 green cardamom pods</li>
+                        <li>2 tsp cumin seeds</li>
+                        <li>6 cloves</li>
+                        <li>Salt to taste</li>
+                        <li>1 bunch mint</li>
+                        <li>1 bunch coriander</li>
+                        <li>500 g aged basmati rice</li>
+                        <li>¼ cup milk, warmed</li>
+                    </ul>
+                </section>
+
+                <section class="panel">
+                    <h2>Steps</h2>
+                    <ol>
+                        <li>Shallow-fry the sliced onions until deep golden; drain on kitchen paper.</li>
+                        <li>Marinate the chicken with yoghurt, spices, ginger-garlic, lemon, chillies, and half the fried onions for at least 1 hour.</li>
+                        <li>Soak the rice, then par-boil with whole spices until just shy of cooked; drain.</li>
+                        <li>Steep saffron in warm milk for colour and aroma.</li>
+                        <li>Layer chicken, rice, herbs, remaining fried onions, and saffron milk in a heavy pot; seal the lid with dough or foil.</li>
+                        <li>Cook on low heat (dum) until the chicken is tender and the rice is fluffy, then rest before opening.</li>
+                    </ol>
+                </section>
+            </div>
+
+            <a class="back-link" href="../index.html">← All recipes</a>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p><a href="https://www.theodinproject.com/">The Odin Project</a> · HTML foundation practice</p>
+    </footer>
 </body>
 </html>
