@@ -3,32 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Garlic Bread</title>
+    <meta name="description" content="Homemade garlic bread with roasted garlic, herbs, and optional cheese.">
+    <title>Garlic Bread | Odin Kitchen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
 </head>
-<body>
-    <a href="../index.html">Homepage</a>
+<body class="recipe-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="site-logo" href="../index.html">Odin <span>Kitchen</span></a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="../index.html#quick">Quick</a>
+                <a href="../index.html#comfort">Comfort</a>
+                <a href="../index.html#world">World</a>
+                <a href="../index.html#light">Lighter</a>
+                <a href="../index.html#sweet">Sweet</a>
+            </nav>
+        </div>
+    </header>
 
-    <h1>Garlic Bread</h1>
+    <main id="main" class="recipe-main">
+        <article class="recipe-article">
+            <header class="recipe-header">
+                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> · Quick · Garlic bread</nav>
+                <h1>Garlic bread</h1>
+                <p class="recipe-meta">Serves 4–6 · 25 minutes</p>
+            </header>
 
-    <img src="https://www.ambitiouskitchen.com/wp-content/uploads/2023/02/Garlic-Bread-5.jpg" width=180 alt="">
+            <figure class="recipe-hero">
+                <img src="https://images.unsplash.com/photo-1573140247632-f846f2ca5bdc?w=1200&q=80" width="800" height="500" alt="Golden garlic bread on a wooden board">
+            </figure>
 
-    <h3>Description</h3>
-    <p>This is the BEST homemade garlic bread you'll ever make. It has fresh herbs, tons of flavorful roasted garlic, and is perfectly toasted. This easy garlic bread recipe is delicious served with your fav pasta dishes & comfort foods, and is a guaranteed crowd-pleaser!</p>
-    <h3>Ingredients</h3>
-    <ul>
-        <li>Bread</li>
-        <li>Butter</li>
-        <li>Garlic</li>
-        <li>Herbs and Spices</li>
-        <li>Cheese</li>
-    </ul>
-    <h3>Steps</h3>
-    <ol>
-        <li>Prep your pan & bread. Line a large baking sheet with parchment paper or tinfoil, slice your bread in half lengthwise, and place the bread cut side up on the baking sheet.</li>
-        <li>Make the garlic butter. In a small bowl mix the herbs and salt together with the softened butter. Spread it evenly over the top of the bread halves.</li>
-        <li>Bake & serve. Bake the bread for 10-15 minutes at 425 degrees F until it’s slightly golden brown on the edges. If you’re adding cheese, add it in the last 2 minutes of baking. Then cool, slice into 1-inch pieces, and devour!</li>
+            <div class="recipe-body">
+                <section>
+                    <h2>Description</h2>
+                    <p>This is the kind of garlic bread people fight over: fresh herbs, plenty of garlic (roasted if you have time), and edges that crackle when you bite. Serve it next to pasta, soup, or straight from the tray.</p>
+                </section>
 
-    </ol>
-    
+                <section class="panel">
+                    <h2>Ingredients</h2>
+                    <ul>
+                        <li>1 large soft Italian loaf or baguette, halved lengthwise</li>
+                        <li>120 g unsalted butter, very soft</li>
+                        <li>4–6 garlic cloves, finely grated (or 1 head roasted garlic squeezed from skins)</li>
+                        <li>1 tbsp finely chopped parsley</li>
+                        <li>½ tsp flaky sea salt</li>
+                        <li>Freshly cracked black pepper</li>
+                        <li>Optional: 80 g grated mozzarella or pecorino for the last minutes of baking</li>
+                    </ul>
+                </section>
+
+                <section class="panel">
+                    <h2>Steps</h2>
+                    <ol>
+                        <li>Heat the oven to 220&nbsp;°C. Line a large baking sheet with parchment.</li>
+                        <li>Stir garlic, parsley, salt, and pepper into the butter until evenly mixed.</li>
+                        <li>Spread the butter generously over the cut sides of the bread; place cut side up on the sheet.</li>
+                        <li>Bake for 10–15 minutes until the edges are deeply golden. If using cheese, scatter it on for the final 2 minutes.</li>
+                        <li>Cool slightly, slice into thick fingers, and serve warm.</li>
+                    </ol>
+                </section>
+            </div>
+
+            <a class="back-link" href="../index.html">← All recipes</a>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p><a href="https://www.theodinproject.com/">The Odin Project</a> · HTML foundation practice</p>
+    </footer>
 </body>
 </html>

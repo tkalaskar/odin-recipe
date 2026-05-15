@@ -3,12 +3,335 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Odin HTML Project</title>
+    <meta name="description" content="Odin Kitchen — a curated collection of home-cooked recipes from quick snacks to slow weekend projects.">
+    <title>Odin Kitchen — Recipe Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>odin recipes</h1>
-    <a href="recipes/biryani.html">Biryani</a> <br>
-    <a href="recipes/methi-chaman.html">Methi Chaman</a><br> 
-    <a href="recipes/garlic-bread.html">Garlic Bread</a>    
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="site-logo" href="index.html">Odin <span>Kitchen</span></a>
+            <nav class="site-nav" aria-label="Sections">
+                <a href="#quick">Quick</a>
+                <a href="#comfort">Comfort</a>
+                <a href="#world">World</a>
+                <a href="#light">Lighter</a>
+                <a href="#sweet">Sweet</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner">
+            <h1 id="hero-title">Cook something worth lingering over</h1>
+            <p>Twenty-five tested ideas — from weeknight wins to weekend projects — all in plain HTML so you can focus on the food.</p>
+        </div>
+    </section>
+
+    <main id="main" class="page-wrap">
+
+        <section id="quick" class="recipe-section">
+            <div class="section-head">
+                <h2>Quick &amp; easy</h2>
+                <p>On the table in under an hour — many in far less.</p>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card">
+                    <a href="recipes/garlic-bread.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1573140247632-f846f2ca5bdc?w=800&q=80" width="400" height="300" alt="Golden garlic bread on a board">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Baking</span>
+                            <h3>Garlic bread</h3>
+                            <p>Crisp edges, soft crumb, and herb butter that actually tastes like garlic.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/greek-salad.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&q=80" width="400" height="300" alt="Fresh vegetable salad in a bowl">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Salad</span>
+                            <h3>Greek salad</h3>
+                            <p>Crunchy veg, briny olives, and a sharp feta finish.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/hummus.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1637949385162-41606584a935?w=800&q=80" width="400" height="300" alt="Creamy hummus with olive oil">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Dip</span>
+                            <h3>Classic hummus</h3>
+                            <p>Silky chickpea dip with tahini, lemon, and cumin.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/guacamole.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1541544744-0b63723a1557?w=800&q=80" width="400" height="300" alt="Guacamole in a bowl with lime">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Dip</span>
+                            <h3>Guacamole</h3>
+                            <p>Chunky, bright, and balanced — hold the watery tomatoes.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/caprese-sandwich.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1528735602780-2552d46dcbaf?w=800&q=80" width="400" height="300" alt="Tomato mozzarella sandwich">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Sandwich</span>
+                            <h3>Caprese sandwich</h3>
+                            <p>Summer tomatoes, milky mozzarella, and basil pesto.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/banana-pancakes.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&q=80" width="400" height="300" alt="Stack of pancakes with syrup">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Breakfast</span>
+                            <h3>Banana pancakes</h3>
+                            <p>Fluffy stacks that use up spotty bananas.</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section id="comfort" class="recipe-section">
+            <div class="section-head">
+                <h2>Comfort &amp; slow cooking</h2>
+                <p>Deep flavours for cosy nights and lazy Sundays.</p>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card">
+                    <a href="recipes/biryani.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1633945274405-6c1c00c8cc9f?w=800&q=80" width="400" height="300" alt="Spiced rice dish with herbs">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Indian</span>
+                            <h3>Chicken biryani</h3>
+                            <p>Layered Hyderabadi-style rice with marinated chicken and aromatics.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/methi-chaman.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&q=80" width="400" height="300" alt="Paneer curry in a bowl">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Indian</span>
+                            <h3>Methi chaman</h3>
+                            <p>Kashmiri-style paneer with fenugreek leaves in a rich gravy.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/beef-stew.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1547592166-23abf4578f78?w=800&q=80" width="400" height="300" alt="Hearty stew in a pot">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Stew</span>
+                            <h3>Red wine beef stew</h3>
+                            <p>Melting beef, red wine, and root vegetables.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/carbonara.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=800&q=80" width="400" height="300" alt="Creamy pasta carbonara">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Pasta</span>
+                            <h3>Pasta carbonara</h3>
+                            <p>Roman-style with egg, pecorino, and guanciale — no cream.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/french-onion-soup.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1604908177119-503403e072ba?w=800&q=80" width="400" height="300" alt="French onion soup with cheese">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Soup</span>
+                            <h3>French onion soup</h3>
+                            <p>Caramelised onions, rich broth, and a cheese lid.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/margherita-pizza.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80" width="400" height="300" alt="Margherita pizza fresh from the oven">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Italian</span>
+                            <h3>Margherita pizza</h3>
+                            <p>Thin crust, San Marzano tomatoes, and fresh mozzarella.</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section id="world" class="recipe-section">
+            <div class="section-head">
+                <h2>World flavours</h2>
+                <p>Spice routes, night markets, and family tables — in your kitchen.</p>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card">
+                    <a href="recipes/pad-thai.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=800&q=80" width="400" height="300" alt="Pad Thai noodles on a plate">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Thai</span>
+                            <h3>Pad Thai</h3>
+                            <p>Tamarind-sweet, fish-sauce-savoury noodles with prawns or tofu.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/beef-tacos.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1551504739-8862e3a1e3c8?w=800&q=80" width="400" height="300" alt="Tacos with toppings">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Mexican</span>
+                            <h3>Beef tacos</h3>
+                            <p>Seasoned mince, warm tortillas, and all the fixings.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/miso-ramen.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800&q=80" width="400" height="300" alt="Bowl of ramen with egg and nori">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Japanese</span>
+                            <h3>Miso ramen</h3>
+                            <p>Umami broth, jammy eggs, and springy noodles.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/shakshuka.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1590412200989-a37d3b7d3524?w=800&q=80" width="400" height="300" alt="Shakshuka in a skillet">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Middle Eastern</span>
+                            <h3>Shakshuka</h3>
+                            <p>Eggs poached in spiced tomato-pepper sauce.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/dal-tadka.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&q=80" width="400" height="300" alt="Yellow lentil dal in a bowl">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Indian</span>
+                            <h3>Dal tadka</h3>
+                            <p>Comforting yellow lentils with a sizzling spiced oil finish.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/chicken-tikka.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800&q=80" width="400" height="300" alt="Grilled chicken skewers">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Indian</span>
+                            <h3>Chicken tikka</h3>
+                            <p>Yoghurt-marinated charred pieces — oven or grill.</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section id="light" class="recipe-section">
+            <div class="section-head">
+                <h2>Lighter plates</h2>
+                <p>Bright soups, fish, and vegetable-forward mains.</p>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card">
+                    <a href="recipes/tomato-basil-soup.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1476718406334-bf5d6a9c8e68?w=800&q=80" width="400" height="300" alt="Tomato soup with basil">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Soup</span>
+                            <h3>Tomato basil soup</h3>
+                            <p>Slow-roasted tomatoes blended silky smooth.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/lemon-garlic-salmon.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&q=80" width="400" height="300" alt="Cooked salmon fillet with lemon">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Fish</span>
+                            <h3>Lemon garlic salmon</h3>
+                            <p>Crisp skin, buttery flesh, minimal fuss.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/vegetable-stir-fry.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80" width="400" height="300" alt="Colourful vegetable stir fry">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Stir fry</span>
+                            <h3>Vegetable stir fry</h3>
+                            <p>High heat, crisp-tender veg, glossy sauce.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/quinoa-buddha-bowl.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&q=80" width="400" height="300" alt="Grain bowl with vegetables">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Bowl</span>
+                            <h3>Quinoa buddha bowl</h3>
+                            <p>Protein, grains, greens, and tahini drizzle.</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section id="sweet" class="recipe-section">
+            <div class="section-head">
+                <h2>Sweet treats</h2>
+                <p>Because dessert is part of a balanced life.</p>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card">
+                    <a href="recipes/chocolate-chip-cookies.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1499636136210-6f843c9d2fde?w=800&q=80" width="400" height="300" alt="Chocolate chip cookies">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Baking</span>
+                            <h3>Chocolate chip cookies</h3>
+                            <p>Crisp edges, chewy centres, pools of dark chocolate.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/apple-crumble.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1624353365286-3f8d62e63e9f?w=800&q=80" width="400" height="300" alt="Apple crumble with ice cream">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Dessert</span>
+                            <h3>Apple crumble</h3>
+                            <p>Soft spiced apples under a buttery oat topping.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="recipe-card">
+                    <a href="recipes/tiramisu.html">
+                        <img class="recipe-card__image" src="https://images.unsplash.com/photo-1571877227200-a008109f6d12?w=800&q=80" width="400" height="300" alt="Tiramisu dusted with cocoa">
+                        <div class="recipe-card__body">
+                            <span class="recipe-card__tag">Italian</span>
+                            <h3>Tiramisu</h3>
+                            <p>Coffee-soaked biscuits, mascarpone clouds, cocoa.</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Built for <a href="https://www.theodinproject.com/lessons/foundations-recipes-project">The Odin Project</a> recipes exercise · Images from <a href="https://unsplash.com/">Unsplash</a></p>
+    </footer>
 </body>
 </html>
